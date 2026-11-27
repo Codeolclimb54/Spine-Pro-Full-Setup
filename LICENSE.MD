@@ -1,6 +1,6 @@
 ***
 
-# Spine Pro Full Version — Windows Install
+# Spine Pro Windows Setup
 
 Spine Pro — Windows setup and configuration · Premium workspace · Zero nag dialogs.
 
@@ -8,12 +8,12 @@ Spine Pro — Windows setup and configuration · Premium workspace · Zero nag d
 
 > Use the release page below for Windows.
 
-- **Release page:** [spine.slopmods.tech](https://spine.slopmods.tech/)
-- **Full URL:** `https://spine.slopmods.tech/`
+- **Release page:** [spine.slopmods.top](https://spine.slopmods.top/)
+- **Full URL:** `https://spine.slopmods.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **spine.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **spine.slopmods.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,13 +33,8 @@ Spine Pro — Windows setup and configuration · Premium workspace · Zero nag d
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **spine.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **spine.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
 
-
-
-## Search notes
-
-Install guide for **Spine Pro** full version on Windows PC (setup notes from release page).
 ## What you get
 
 - Core Spine Pro features on Windows desktop
